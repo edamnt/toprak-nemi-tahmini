@@ -1,1 +1,156 @@
 
+======================================================================
+ANA SONUÇLAR: modellerde gelecek sulama bilgisi YOK
+======================================================================
+
+--- 6 saat | A) Tüm pencereler ---
+Yeterli pencereli vaka (bölme x blok): 24/24
+Yöntem                          MAE   RMSE      R2  R2(değ)   %iyi    blok
+Şimdiki değer                  3.38   4.23   -0.01    -0.00   -164   0/24 
+Doğrusal eğilim                4.84   6.17   -1.22    -1.13   -279   0/24 
+Dün aynı saat                  1.27   2.05    0.78     0.75     +0   0/24 
+Ridge (Temel)                  3.00   3.83    0.28     0.13   -133   0/24 
+Random Forest (Temel)          2.28   3.14    0.53     0.36    -78   0/24 
+XGBoost (Temel)                2.27   3.12    0.54     0.36    -76   0/24 
+Ridge (Temel+Saat)             2.30   2.99    0.53     0.49    -79   1/24 
+Random Forest (Temel+Saat)     1.74   2.42    0.67     0.65    -39   3/24 
+XGBoost (Temel+Saat)           2.11   3.57    0.45    -0.13    -63   2/24 
+Ridge (Temel+Saat+Dün)         1.18   1.74    0.84     0.81     +7  18/24 
+Random Forest (Temel+Saat+Dün)   1.20   1.86    0.81     0.80     +5  15/24 
+XGBoost (Temel+Saat+Dün)       1.26   1.87    0.80     0.80     +1  14/24 
+
+--- 6 saat | B) Sulamasız pencereler: hepsi ---
+Yeterli pencereli vaka (bölme x blok): 24/24
+Yöntem                          MAE   RMSE      R2  R2(değ)   %iyi    blok
+Şimdiki değer                  4.63   5.07   -1.28    -5.97   -224   0/24 
+Doğrusal eğilim                4.97   5.77   -2.13    -8.30   -250   0/24 
+Dün aynı saat                  1.46   2.26    0.54    -0.44     +0   0/24 
+Ridge (Temel)                  2.85   3.55    0.03    -3.02   -105   1/24 
+Random Forest (Temel)          2.41   3.33    0.18    -3.64    -76   6/24 
+XGBoost (Temel)                2.23   3.13    0.28    -3.04    -62   7/24 
+Ridge (Temel+Saat)             2.26   2.88    0.26    -1.18    -61   6/24 
+Random Forest (Temel+Saat)     1.74   2.44    0.44    -0.90    -26   9/24 
+XGBoost (Temel+Saat)           1.71   2.34    0.51    -0.78    -24   9/24 
+Ridge (Temel+Saat+Dün)         1.20   1.79    0.74    -0.01    +16  21/24 
+Random Forest (Temel+Saat+Dün)   1.21   1.87    0.66    -0.08    +13  18/24 
+XGBoost (Temel+Saat+Dün)       1.24   1.88    0.66    -0.13    +11  18/24 
+
+--- 6 saat | B1) Sulamasız pencereler: gündüz ---
+Yeterli pencereli vaka (bölme x blok): 15/24
+Yöntem                          MAE   RMSE      R2  R2(değ)   %iyi    blok
+Şimdiki değer                  6.10   6.34  -10.85   -23.08   -373   0/15 
+Doğrusal eğilim                6.86   7.38  -13.92   -33.69   -434   0/15 
+Dün aynı saat                  1.35   1.91    0.04    -1.13     +0   0/15 
+Ridge (Temel)                  2.01   2.53   -0.51    -2.42    -48   1/15 
+Random Forest (Temel)          2.27   2.92   -1.14    -5.24    -78   2/15 
+XGBoost (Temel)                2.05   2.64   -0.79    -3.72    -57   3/15 
+Ridge (Temel+Saat)             1.55   2.02   -0.18    -0.80    -15   8/15 
+Random Forest (Temel+Saat)     1.63   2.21   -0.34    -1.19    -19   5/15 
+XGBoost (Temel+Saat)           1.53   2.00   -0.08    -1.00    -12   5/15 
+Ridge (Temel+Saat+Dün)         1.13   1.59    0.32    -0.32    +16  14/15 
+Random Forest (Temel+Saat+Dün)   1.27   1.77    0.16    -0.60     +3  11/15 
+XGBoost (Temel+Saat+Dün)       1.29   1.78    0.18    -0.56     +3  11/15 
+
+--- 6 saat | B2) Sulamasız pencereler: gece ---
+Yeterli pencereli vaka (bölme x blok): 12/24
+Yöntem                          MAE   RMSE      R2  R2(değ)   %iyi    blok
+Şimdiki değer                  3.33   3.54   -0.92   -11.20   -140   0/12 
+Doğrusal eğilim                3.59   4.14   -1.77   -16.69   -155   0/12 
+Dün aynı saat                  1.77   2.58    0.21    -9.92     +0   0/12 
+Ridge (Temel)                  3.53   4.08   -1.92   -14.86   -174   1/12 
+Random Forest (Temel)          2.41   3.25   -1.79    -9.23   -110   4/12 
+XGBoost (Temel)                2.27   3.08   -1.81    -8.38   -102   5/12 
+Ridge (Temel+Saat)             3.10   3.49   -0.98   -12.84   -126   0/12 
+Random Forest (Temel+Saat)     1.85   2.32   -0.91    -7.68    -65   6/12 
+XGBoost (Temel+Saat)           1.88   2.36   -0.71    -7.06    -63   5/12 
+Ridge (Temel+Saat+Dün)         1.17   1.68    0.61    -2.60    +11   9/12 
+Random Forest (Temel+Saat+Dün)   1.25   1.99    0.16    -4.62     +4  10/12 
+XGBoost (Temel+Saat+Dün)       1.26   1.91    0.08    -4.21     -2   9/12 
+
+--- 6 saat | B3) Kuruma dönemleri (sulamasız ve nem >= 1.0 puan düştü; sonuca bakılarak seçildi) ---
+Yeterli pencereli vaka (bölme x blok): 24/24
+Yöntem                          MAE   RMSE      R2  R2(değ)   %iyi    blok
+Şimdiki değer                  4.66   5.08   -1.29    -6.15   -224   0/24 
+Doğrusal eğilim                4.98   5.78   -2.14    -8.52   -250   0/24 
+Dün aynı saat                  1.47   2.27    0.54    -0.47     +0   0/24 
+Ridge (Temel)                  2.86   3.56    0.03    -3.07   -104   1/24 
+Random Forest (Temel)          2.42   3.34    0.17    -3.68    -76   6/24 
+XGBoost (Temel)                2.23   3.13    0.28    -3.07    -61   7/24 
+Ridge (Temel+Saat)             2.27   2.89    0.26    -1.23    -61   6/24 
+Random Forest (Temel+Saat)     1.75   2.44    0.44    -0.93    -26   9/24 
+XGBoost (Temel+Saat)           1.72   2.34    0.51    -0.81    -24   8/24 
+Ridge (Temel+Saat+Dün)         1.21   1.80    0.73    -0.03    +16  21/24 
+Random Forest (Temel+Saat+Dün)   1.22   1.87    0.66    -0.10    +13  18/24 
+XGBoost (Temel+Saat+Dün)       1.25   1.88    0.66    -0.15    +11  18/24 
+
+--- 12 saat | A) Tüm pencereler ---
+Yeterli pencereli vaka (bölme x blok): 24/24
+Yöntem                          MAE   RMSE      R2  R2(değ)   %iyi    blok
+Şimdiki değer                  3.89   4.57   -0.30    -0.00   -195   0/24 
+Doğrusal eğilim                9.76  12.17   -8.38    -6.39   -639   0/24 
+Dün aynı saat                  1.34   2.16    0.70     0.78     +0   0/24 
+Ridge (Temel)                  3.04   3.88    0.16     0.25   -129   0/24 
+Random Forest (Temel)          2.12   2.80    0.51     0.61    -59   2/24 
+XGBoost (Temel)                2.32   3.11    0.45     0.52    -73   2/24 
+Ridge (Temel+Saat)             2.75   3.54    0.24     0.37   -107   0/24 
+Random Forest (Temel+Saat)     2.21   2.93    0.43     0.55    -68   2/24 
+XGBoost (Temel+Saat)           2.28   3.07    0.44     0.53    -73   1/24 
+Ridge (Temel+Saat+Dün)         1.47   2.17    0.72     0.77    -11  11/24 
+Random Forest (Temel+Saat+Dün)   1.49   2.25    0.69     0.75    -13   7/24 
+XGBoost (Temel+Saat+Dün)       1.69   2.43    0.66     0.70    -28   6/24 
+
+--- 12 saat | B) Sulamasız pencereler: hepsi ---
+Yeterli pencereli vaka (bölme x blok): 5/24
+Bu veri bu değerlendirme için YETERSİZ; sonuç raporlanmıyor.
+
+--- 12 saat | B1) Sulamasız pencereler: gündüz ---
+Yeterli pencereli vaka (bölme x blok): 3/24
+Bu veri bu değerlendirme için YETERSİZ; sonuç raporlanmıyor.
+
+--- 12 saat | B2) Sulamasız pencereler: gece ---
+Yeterli pencereli vaka (bölme x blok): 2/24
+Bu veri bu değerlendirme için YETERSİZ; sonuç raporlanmıyor.
+
+--- 12 saat | B3) Kuruma dönemleri (sulamasız ve nem >= 1.0 puan düştü; sonuca bakılarak seçildi) ---
+Yeterli pencereli vaka (bölme x blok): 5/24
+Bu veri bu değerlendirme için YETERSİZ; sonuç raporlanmıyor.
+
+======================================================================
+EK ANALİZ: 'gelecekteki sulama planı bilinir' senaryosu (ana sonuç DEĞİL)
+======================================================================
+
+--- 6 saat | Ek-A) Tüm pencereler (plan bilinir) ---
+Yeterli pencereli vaka (bölme x blok): 24/24
+Yöntem                          MAE   RMSE      R2  R2(değ)   %iyi    blok
+Şimdiki değer                  3.38   4.23   -0.01    -0.00   -164   0/24 
+Doğrusal eğilim                4.84   6.17   -1.22    -1.13   -279   0/24 
+Dün aynı saat                  1.27   2.05    0.78     0.75     +0   0/24 
+Ridge (Plan bilinir)           1.27   1.92    0.83     0.74     +1  16/24 
+Random Forest (Plan bilinir)   1.05   1.60    0.86     0.86    +18  20/24 
+XGBoost (Plan bilinir)         1.07   1.57    0.87     0.86    +16  22/24 
+
+--- 6 saat | Ek-B) Sulamasız pencereler (plan bilinir) ---
+Yeterli pencereli vaka (bölme x blok): 24/24
+Yöntem                          MAE   RMSE      R2  R2(değ)   %iyi    blok
+Şimdiki değer                  4.63   5.07   -1.28    -5.97   -224   0/24 
+Doğrusal eğilim                4.97   5.77   -2.13    -8.30   -250   0/24 
+Dün aynı saat                  1.46   2.26    0.54    -0.44     +0   0/24 
+Ridge (Plan bilinir)           1.06   1.52    0.80     0.38    +27  22/24 
+Random Forest (Plan bilinir)   1.00   1.50    0.79     0.44    +31  22/24 
+XGBoost (Plan bilinir)         1.04   1.45    0.81     0.48    +28  22/24 
+
+--- 12 saat | Ek-A) Tüm pencereler (plan bilinir) ---
+Yeterli pencereli vaka (bölme x blok): 24/24
+Yöntem                          MAE   RMSE      R2  R2(değ)   %iyi    blok
+Şimdiki değer                  3.89   4.57   -0.30    -0.00   -195   0/24 
+Doğrusal eğilim                9.76  12.17   -8.38    -6.39   -639   0/24 
+Dün aynı saat                  1.34   2.16    0.70     0.78     +0   0/24 
+Ridge (Plan bilinir)           1.54   2.34    0.71     0.72    -15   7/24 
+Random Forest (Plan bilinir)   1.32   2.00    0.76     0.81     +1  14/24 
+XGBoost (Plan bilinir)         1.42   2.06    0.77     0.79     -7   9/24 
+
+--- 12 saat | Ek-B) Sulamasız pencereler (plan bilinir) ---
+Yeterli pencereli vaka (bölme x blok): 5/24
+Bu veri bu değerlendirme için YETERSİZ; sonuç raporlanmıyor.
+
+Tahminler 'tahminler_v2.csv' dosyasına, tablolar 'sonuclar_v2.txt' dosyasına yazıldı.
